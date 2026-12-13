@@ -40,5 +40,14 @@
       <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/hanseeeh/hanseeeh/output/github-snake.svg" />
     </picture>
   </div>
+  
+
+  <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF%2C100:B026FF&height=120&section=footer" />
+      <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:4b91f1%2C100:8dbdff&height=120&section=footer" />
+      <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4b91f1%2C100:8dbdff&height=120&section=footer" width="100%" alt="" />
+  </picture>
+
+  
 
 </div>
